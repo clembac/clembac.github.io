@@ -1,0 +1,61 @@
+<!-- VIDEO SECTION -->
+<section class="cv-card" id="talks" aria-labelledby="cv-video-heading">
+  <h2 id="cv-video-heading"><i class="fa fa-youtube-play" aria-hidden="true"></i>Videos &amp; talks</h2>
+  <p class="cv-conf-text">
+    Talks, keynotes and podcasts about what my team and I learned bringing AI into a newsroom at Brut:
+    <strong>AI video translation &amp; dubbing</strong>, <strong>ethical recommendation algorithms</strong>
+    and <strong>getting journalists on board with Generative AI</strong>. Read the short write-up under each video.
+  </p>
+  <div class="cv-video-slider" aria-label="Video slider">
+    <button type="button" class="cv-video-slider-prev" aria-label="Previous video"><i class="fa fa-chevron-left" aria-hidden="true"></i></button>
+    <button type="button" class="cv-video-slider-next" aria-label="Next video"><i class="fa fa-chevron-right" aria-hidden="true"></i></button>
+    <div class="cv-video-track">
+      <article class="cv-video-slide is-active" data-video-index="0">
+        <div class="cv-video-card">
+          <iframe src="https://www.youtube.com/embed/FHRpPeoPRQ4" title="Les coulisses d'un CTO (Tech.Rocks) with Clément Baccar" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </article>
+      <article class="cv-video-slide" data-video-index="1">
+        <div class="cv-video-card">
+          <iframe src="https://www.youtube.com/embed/L8_SFgwgX14" title="AI Corner podcast: where AI belongs in a newsroom, with Clément Baccar" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </article>
+      <article class="cv-video-slide" data-video-index="2">
+        <div class="cv-video-card">
+          <iframe src="https://www.youtube.com/embed/Pxm_Fupr1kw" title="Les Carnets de l'IA podcast: Generative AI at Brut, with Clément Baccar" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </article>
+      <article class="cv-video-slide" data-video-index="3">
+        <div class="cv-video-card">
+          <iframe src="https://www.youtube.com/embed/SbOfefBMiuI" title="GAIN meetup #3: Generative AI at Brut, assist don't replace, by Clément Baccar" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </article>
+      <article class="cv-video-slide" data-video-index="4">
+        <div class="cv-video-card">
+          <iframe src="https://www.youtube.com/embed/e65GwpqRpOg" title="Gen AI Days Paris: translating news videos with Generative AI, by Clément Baccar" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </article>
+      <article class="cv-video-slide" data-video-index="5">
+        <div class="cv-video-card">
+          <iframe src="https://www.youtube.com/embed/111FOvc3JDs" title="hymaïa keynote: ethical AI by design, by Clément Baccar" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </article>
+    </div>
+    <div class="cv-video-dots" aria-label="Slide navigation">
+      <button type="button" class="cv-video-dot is-active" aria-label="Video 1" data-slide="0"></button>
+      <button type="button" class="cv-video-dot" aria-label="Video 2" data-slide="1"></button>
+      <button type="button" class="cv-video-dot" aria-label="Video 3" data-slide="2"></button>
+      <button type="button" class="cv-video-dot" aria-label="Video 4" data-slide="3"></button>
+      <button type="button" class="cv-video-dot" aria-label="Video 5" data-slide="4"></button>
+      <button type="button" class="cv-video-dot" aria-label="Video 6" data-slide="5"></button>
+    </div>
+  </div>
+  <div class="video-articles">
+    <div class="va-langbar" role="group" aria-label="Article language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fr" aria-pressed="false">FR</button></div>
+    {% include talks/card.html slug="ai-corner-podcast-ai-in-the-newsroom" %}
+    {% include talks/card.html slug="carnets-de-l-ia-generative-ai-at-brut" %}
+    {% include talks/card.html slug="gain-meetup-generative-ai-at-brut" %}
+    {% include talks/card.html slug="gen-ai-days-ai-video-translation" %}
+    {% include talks/card.html slug="hymaia-ethical-ai-by-design" %}
+  </div>
+</section>

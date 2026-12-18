@@ -1,0 +1,7 @@
+{%- assign t = site.data.talks | where: "slug", include.slug | first -%}
+{%- if include.lang == "fr" -%}{%- assign items = t.faq_fr -%}{%- assign heading = "Questions fréquentes" -%}
+{%- else -%}{%- assign items = t.faq_en -%}{%- assign heading = "FAQ" -%}{%- endif -%}
+<div class="va-faq">
+<h4>{{ heading }}</h4>
+{% for f in items %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+{% endfor %}</div>

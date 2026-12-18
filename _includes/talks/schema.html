@@ -1,0 +1,52 @@
+{%- assign t = include.talk -%}
+{%- if page.lang == "fr" -%}{%- assign faq = t.faq_fr -%}{%- assign desc = t.description_fr -%}{%- else -%}{%- assign faq = t.faq_en -%}{%- assign desc = t.description_en -%}{%- endif -%}
+{%- assign url = site.url | append: page.url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": {{ url | append: "#article" | jsonify }},
+      "headline": {{ include.title | jsonify }},
+      "description": {{ desc | jsonify }},
+      "inLanguage": {{ page.lang | jsonify }},
+      "datePublished": {{ t.date | jsonify }},
+      "dateModified": {{ site.time | date_to_xmlschema | jsonify }},
+      "mainEntityOfPage": {{ url | jsonify }},
+      "image": {{ site.url | append: page.image.path | jsonify }},
+      "author": { "@id": {{ site.url | append: "/#person" | jsonify }}, "@type": "Person", "name": "Clément Baccar", "url": {{ site.url | append: "/" | jsonify }} },
+      "about": { "@id": {{ url | append: "#video" | jsonify }} }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": {{ url | append: "#video" | jsonify }},
+      "name": {{ include.title | jsonify }},
+      "description": {{ desc | jsonify }},
+      "thumbnailUrl": {{ "https://i.ytimg.com/vi/" | append: t.video | append: "/hqdefault.jpg" | jsonify }},
+      "uploadDate": {{ t.date | jsonify }},
+      "duration": {{ t.duration | jsonify }},
+      "embedUrl": {{ "https://www.youtube.com/embed/" | append: t.video | jsonify }},
+      "contentUrl": {{ "https://www.youtube.com/watch?v=" | append: t.video | jsonify }},
+      "inLanguage": "fr"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": {{ url | append: "#faq" | jsonify }},
+      "inLanguage": {{ page.lang | jsonify }},
+      "mainEntity": [
+        {%- for f in faq -%}
+        { "@type": "Question", "name": {{ f.q | strip_html | jsonify }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | strip_html | jsonify }} } }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Clément Baccar", "item": {{ site.url | append: "/" | jsonify }} },
+        { "@type": "ListItem", "position": 2, "name": {{ include.title | jsonify }}, "item": {{ url | jsonify }} }
+      ]
+    }
+  ]
+}
+</script>

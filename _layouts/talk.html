@@ -1,0 +1,62 @@
+---
+---
+{%- assign t = site.data.talks | where: "slug", page.talk | first -%}
+{%- if page.lang == "fr" -%}
+  {%- assign title = t.title_fr -%}{%- assign day = t.date_fr -%}{%- assign other = "/talks/" | append: t.slug | append: "/" -%}
+  {%- assign L_switch = "Read in English" -%}{%- assign L_switch_lang = "en" -%}{%- assign L_home = "Accueil" -%}{%- assign L_talks = "Conférences" -%}
+  {%- assign L_watch = "Voir sur YouTube ↗" -%}{%- assign L_more = "Autres conférences" -%}{%- assign L_min = "min" -%}{%- assign base = "/fr/talks/" -%}
+{%- else -%}
+  {%- assign title = t.title_en -%}{%- assign day = t.date_en -%}{%- assign other = "/fr/talks/" | append: t.slug | append: "/" -%}
+  {%- assign L_switch = "Lire en français" -%}{%- assign L_switch_lang = "fr" -%}{%- assign L_home = "Home" -%}{%- assign L_talks = "Talks" -%}
+  {%- assign L_watch = "Watch on YouTube ↗" -%}{%- assign L_more = "More talks" -%}{%- assign L_min = "min" -%}{%- assign base = "/talks/" -%}
+{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+  {% include head.html %}
+  {% include talks/schema.html talk=t title=title %}
+</head>
+<body class="talk-body">
+  <div class="arcade-wrap">
+    <div class="arcade-inner">
+      <header class="talk-top">
+        <a class="cv-brand" href="{{ '/' | relative_url }}">Clément Baccar</a>
+        <a class="talk-switch" href="{{ other | relative_url }}" hreflang="{{ L_switch_lang }}" lang="{{ L_switch_lang }}">{{ L_switch }}</a>
+      </header>
+      <nav class="talk-crumbs" aria-label="Breadcrumb">
+        <a href="{{ '/' | relative_url }}">{{ L_home }}</a> <span aria-hidden="true">›</span>
+        <a href="{{ '/#talks' | relative_url }}">{{ L_talks }}</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">{{ t.kicker | split: " · " | first }}</span>
+      </nav>
+
+      <main>
+        <article class="video-article talk-page is-open">
+          <p class="va-kicker">{{ t.kicker }}</p>
+          <h1>{{ title }}</h1>
+          <p class="talk-meta"><time datetime="{{ t.date }}">{{ day }}</time> · {{ t.minutes }} {{ L_min }} · <a href="https://www.youtube.com/watch?v={{ t.video }}" target="_blank" rel="noopener">{{ L_watch }}</a></p>
+          <div class="talk-video">
+            <iframe src="https://www.youtube-nocookie.com/embed/{{ t.video }}" title="{{ title | escape }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="va-lang" lang="{{ page.lang }}">
+            {% capture body %}talks/{{ t.slug }}/{{ page.lang }}.html{% endcapture %}{% include {{ body }} %}
+          </div>
+        </article>
+
+        <nav class="talk-more" aria-labelledby="talk-more-h">
+          <h2 id="talk-more-h">{{ L_more }}</h2>
+          <ul>
+          {%- for o in site.data.talks -%}{%- if o.slug != t.slug -%}
+            <li><a href="{{ base | append: o.slug | append: '/' | relative_url }}">{% if page.lang == "fr" %}{{ o.title_fr }}{% else %}{{ o.title_en }}{% endif %}</a> <span>{{ o.kicker | split: " · " | first }}</span></li>
+          {%- endif -%}{%- endfor -%}
+          </ul>
+        </nav>
+      </main>
+
+      {% include sections/footer.html %}
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/roughjs@4.6.6/bundled/rough.js" defer></script>
+  <script src="{{ '/assets/js/sketch.js' | relative_url }}" defer></script>
+</body>
+</html>

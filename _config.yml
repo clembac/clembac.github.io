@@ -1,17 +1,45 @@
+# Site settings (used by jekyll-seo-tag, jekyll-sitemap and jekyll-feed)
+title: "Clément Baccar"
+tagline: "Chief Data & AI Officer, CMA Media"
+description: "Clément Baccar is Chief Data & AI Officer at CMA Media and a hands-on Generative AI expert based in Paris: data strategy, MLOps, modern data platforms, AI training and advisory."
+url: "https://clembac.github.io"
+baseurl: ""
+lang: en_US
+author:
+  name: "Clément Baccar"
+  url: "https://clembac.github.io"
+  twitter: baccarclement
+logo: /assets/img/apple-touch-icon.png
+twitter:
+  username: baccarclement
+  card: summary_large_image
+social:
+  name: "Clément Baccar"
+  links:
+    - https://www.linkedin.com/in/clement-baccar-a23b6768/
+    - https://github.com/clembac
+    - https://twitter.com/baccarclement
+    - https://www.malt.fr/profile/clementbaccar
+# Search Console: paste the verification code here once you have it
+# webmaster_verifications:
+#   google: "xxxxxxxx"
+
+# Talk write-ups: one page per talk and language, built from _talks/ and _data/talks.json
+collections:
+  talks:
+    output: true
+
 # Build settings
-
 markdown: kramdown
-permalink: none
-plugins:             [jekyll-sitemap, jekyll-feed,  jekyll-seo-tag]
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-redirect-from
 
-port: 4000
-
-sass:
-  sass_dir: assets/css
-  style: :nested
-
-# Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-
-title:		           "Clement Baccar"
-description:	       "data world"
-author:              "Clément Baccar"
+exclude:
+  - Dockerfile
+  - docker-compose.yml
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md

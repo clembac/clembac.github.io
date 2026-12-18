@@ -1,0 +1,27 @@
+<p class="va-intro">When around 90% of your audience trusts your content, AI ethics becomes a business requirement. In this hymaïa keynote, Brut's data team explains how they handle it in practice, using Brut's own recommendation algorithm as the example.</p>
+<div class="va-body">
+<h4>Start from the impact on people</h4>
+<figure class="va-fig"><img src="/assets/img/talks/ethical-ai-audience-trust.jpg" alt="Brut's audience trust compared with other media (keynote slide)" loading="lazy" width="1280" height="720"><figcaption>Brut's audience trust compared with other media (keynote slide)</figcaption></figure>
+<p>There is no agreed definition of “ethical AI”, but there are plenty of clear failures: biased hiring algorithms, environmental cost, opaque systems that decide people's futures. What they share is their impact on people. The team starts there, and treats every data professional as user, builder and stand-in regulator at once.</p>
+<h4>A recommendation feed with guardrails</h4>
+<figure class="va-fig"><img src="/assets/img/talks/ethical-ai-recommendation-feed.jpg" alt="How the Brut app feed mixes content similarity and collaborative filtering" loading="lazy" width="1280" height="720"><figcaption>How the Brut app feed mixes content similarity and collaborative filtering</figcaption></figure>
+<p>Clément presents the feed algorithm in the Brut app, live since April 2023 and retrained daily. It combines content similarity and collaborative filtering, with explicit (likes, shares) and implicit (watch time) signals. To limit popularity bias and filter bubbles, the team:</p>
+<ul>
+<li>monitors business KPIs and the mix of content types in the feed;</li>
+<li>left demographic variables out from the start;</li>
+<li>lets the editors boost lives and breaking news.</li>
+</ul>
+<p>Next steps: more serendipity, and bias detection using simulated users, built with academic researchers.</p>
+<figure class="va-fig"><img src="/assets/img/talks/ethical-ai-bias-mitigation.jpg" alt="Bias mitigation strategy: what is live and what is coming" loading="lazy" width="1280" height="720"><figcaption>Bias mitigation strategy: what is live and what is coming</figcaption></figure>
+<h4>Ground rules for Generative AI</h4>
+<p>For a media outlet, hallucinations, missing sources and disinformation are serious risks. So the team prefers open-source or self-hosted models over black boxes, trains the whole data team (not only data scientists), and works on clearly labelling AI-generated visuals.</p>
+<div class="va-takeaways">
+<p class="va-takeaways-title">Key takeaways</p>
+<ul>
+<li>Bias comes from how we build AI and the data we feed it, so diverse hiring is a technical lever.</li>
+<li>Explainability is good change management: co-design, testing with users, training.</li>
+<li>Starting from scratch with no legacy systems is the best time to build ethics in.</li>
+</ul>
+</div>
+{% include talks/faq.html slug="hymaia-ethical-ai-by-design" lang="en" %}
+</div>

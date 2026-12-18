@@ -1,0 +1,46 @@
+# Clément Baccar
+
+> Clément Baccar is Chief Data & AI Officer at CMA Media, the media group that includes Brut., based in Paris. He leads the data and AI team, builds data platforms, puts machine-learning models into production and brings Generative AI into the newsroom, working hand in hand with journalists. He also gives talks, trains teams on AI (Pollen) and advises companies.
+
+Site: https://clembac.github.io/ (English, with French versions of every talk write-up)
+
+## Career
+
+- December 2026 – now: Chief Data & AI Officer, CMA Media (Paris)
+- 2022 – now: Head of Data & AI, Brut. (part of the CMA Media group)
+- 2023 – now: AI trainer, Pollen
+- 2018 – 2022: Head of Data & ML Engineering, namR (geospatial data platform)
+- 2016 – 2018: Machine Learning Engineer, Saegus
+- 2014 – 2015: ML Engineer, Customer Insight, Air France
+
+## Education
+
+- Advanced Master in IT management, ESSEC Business School × Télécom Paris (2015 – 2016)
+- MSc Financial Mathematics & Economics (MAEF), then MSc Data Science, Université Paris 1 Panthéon-Sorbonne (2013 – 2015)
+- Exchange year, University of Groningen (2012 – 2013)
+- Bachelor in applied mathematics & social sciences, Université Côte d'Azur (2010 – 2013)
+
+## Talks and write-ups
+
+Each talk has its own page in English and in French (/fr/talks/…), with the video and an FAQ.
+
+
+- [Where AI belongs in a newsroom, and where it doesn't](https://clembac.github.io/talks/ai-corner-podcast-ai-in-the-newsroom/): AI Corner podcast (AI Partners).
+- [Generative AI at Brut: an opportunity, not a threat](https://clembac.github.io/talks/carnets-de-l-ia-generative-ai-at-brut/): Les Carnets de l'IA podcast. Video translation with human review, video-to-article for SEO, how the AI team is organised.
+- [Generative AI at Brut: assist, don't replace](https://clembac.github.io/talks/gain-meetup-generative-ai-at-brut/): GAIN meetup #3 (GenAI Network). Adoption blockers (knowledge, access, rules), a Slack research bot with sources, AI-assisted articles at under €1 each, fine-tuning a Mistral model on Brut's archive.
+- [Translating news videos with Generative AI: lessons from Brut](https://clembac.github.io/talks/gen-ai-days-ai-video-translation/): Gen AI Days Paris. AI dubbing cut translation time in half; fewer than 1% of comments objected to the AI voice; no AI voice on breaking news; translation stays human-managed.
+- [Ethical AI by design: when audience trust is the business](https://clembac.github.io/talks/hymaia-ethical-ai-by-design/): hymaïa keynote on ethical recommendation algorithms and bias mitigation.
+
+## Press
+
+- [Clément Baccar devient Chief Data & AI Officer de CMA Media](https://alliancy.fr/clement-baccar-devient-chief-data-and-ai-officer-de-cma-media-d62eeafc-d93f-44f6-92ec-b32f83aa48b9) (Alliancy)
+- [Déployer l'IA sans perdre son âme : le pari réussi de Brut](https://lehub.bpifrance.fr/deployer-lia-sans-perdre-son-ame-le-pari-reussi-de-brut/) (Bpifrance Le Hub)
+- [Le média Brut développe sa stratégie dataops](https://www.lemondeinformatique.fr/donnees-ia/2023-10-02-le-media-brut-developpe-sa-strategie-dataops) (Le Monde Informatique)
+- [Brut pratique le dataops pour faire fructifier les data issues des médias sociaux](https://www.cio-online.com/actualites/lire-brut-pratique-le-dataops-pour-faire-fructifier-les-data-issues-des-medias-sociaux-15190.html) (CIO Online)
+
+## Profiles
+
+- LinkedIn: https://www.linkedin.com/in/clement-baccar-a23b6768/
+- GitHub: https://github.com/clembac
+- Malt: https://www.malt.fr/profile/clementbaccar
+- Pollen: https://pollen.fr/trainers/clement-baccar

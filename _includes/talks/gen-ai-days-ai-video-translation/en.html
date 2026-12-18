@@ -1,0 +1,27 @@
+<p class="va-intro">Together with Adrien, Brut's head of data, Clément shows how a small data team built an AI dubbing and subtitling pipeline from off-the-shelf parts, without being LLM experts, and what broke along the way.</p>
+<div class="va-body">
+<h4>The pipeline, step by step</h4>
+<figure class="va-fig"><img src="/assets/img/talks/ai-dubbing-workflow.jpg" alt="The final AI dubbing workflow, from original audio to voice-over" loading="lazy" width="1280" height="720"><figcaption>The final AI dubbing workflow, from original audio to voice-over</figcaption></figure>
+<ul>
+<li><strong>Transcription and diarization</strong>: OpenAI Whisper hallucinated on noisy field footage (protests, kitchens, overlapping speakers), so the team switched to Gladia.</li>
+<li><strong>Speaker gender and voice separation</strong>: INA's open-source segmenter and Deezer's Spleeter, so each speaker gets a matching synthetic voice and the final mix stays clean.</li>
+<li><strong>Translation</strong>: GPT-4 does well between European languages. For distant language pairs, going through English as a pivot language works better.</li>
+<li><strong>Rewording to fit the time</strong>: English is about 10% shorter than French and Spanish about 10% longer, so an LLM shortens or lengthens lines to match the original timing.</li>
+<li><strong>Text-to-speech, subtitles and on-screen graphics</strong>: subtitles are cut using grammar-based rules, and on-screen text is replaced through Premiere Pro's APIs.</li>
+</ul>
+<h4>A person always checks the result</h4>
+<p>A mistake early in the chain spreads through every later step, so journalists check and fine-tune each translation in Checksub's editor. Brut chose not to use voice cloning with lip-sync on its journalists for now, for technical and ethical reasons.</p>
+<h4>Results</h4>
+<figure class="va-fig"><img src="/assets/img/talks/ai-dubbing-results.jpg" alt="Results so far, and the limits Brut set itself" loading="lazy" width="1280" height="720"><figcaption>Results so far, and the limits Brut set itself</figcaption></figure>
+<p>About fifty short videos were published on Brut America and Brut Spain. Translation time was cut in half, the videos performed as well as usual, and fewer than 1% of comments objected to the AI voice. Two firm rules: no AI voice on breaking news, and every translation is managed by a person. Scaling it up, mostly on the Premiere Pro side, is the next challenge.</p>
+<figure class="va-fig"><img src="/assets/img/talks/ai-dubbing-takeaways.jpg" alt="The talk's own key takeaways slide" loading="lazy" width="1280" height="720"><figcaption>The talk's own key takeaways slide</figcaption></figure>
+<div class="va-takeaways">
+<p class="va-takeaways-title">Key takeaways</p>
+<ul>
+<li>Combine specialised tools instead of building everything in-house.</li>
+<li>The data scientist's role is moving from training models to choosing and combining them.</li>
+<li>Keep an editing interface for the people who own the final word.</li>
+</ul>
+</div>
+{% include talks/faq.html slug="gen-ai-days-ai-video-translation" lang="en" %}
+</div>

@@ -1,0 +1,47 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "{{ site.url }}/#profile",
+  "url": "{{ site.url }}/",
+  "name": "{{ page.title | default: site.title }}",
+  "inLanguage": ["en", "fr"],
+  "dateModified": "{{ site.time | date_to_xmlschema }}",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "{{ site.url }}/#person",
+    "name": "Clément Baccar",
+    "alternateName": "Clement Baccar",
+    "givenName": "Clément",
+    "familyName": "Baccar",
+    "jobTitle": "Chief Data & AI Officer",
+    "worksFor": { "@type": "Organization", "name": "CMA Media", "description": "Media group that includes Brut." },
+    "description": "{{ site.description }}",
+    "url": "{{ site.url }}/",
+    "image": "{{ site.url }}/assets/img/og-card.png",
+    "nationality": "FR",
+    "homeLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": "Paris", "addressCountry": "FR" } },
+    "knowsLanguage": ["fr", "en"],
+    "knowsAbout": ["Generative AI", "AI in journalism", "AI video translation and dubbing", "Ethical AI", "Recommendation systems", "Data strategy", "Data platforms", "MLOps", "Machine learning", "LLM evaluation", "AI training"],
+    "hasOccupation": [
+      { "@type": "Occupation", "name": "Chief Data & AI Officer", "occupationLocation": { "@type": "City", "name": "Paris" } },
+      { "@type": "Occupation", "name": "AI trainer" }
+    ],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Université Côte d'Azur" },
+      { "@type": "CollegeOrUniversity", "name": "University of Groningen" },
+      { "@type": "CollegeOrUniversity", "name": "Université Paris 1 Panthéon-Sorbonne" },
+      { "@type": "CollegeOrUniversity", "name": "ESSEC Business School" },
+      { "@type": "CollegeOrUniversity", "name": "Télécom Paris" }
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/clement-baccar-a23b6768/",
+      "https://github.com/clembac",
+      "https://twitter.com/baccarclement",
+      "https://www.malt.fr/profile/clementbaccar",
+      "https://pollen.fr/trainers/clement-baccar",
+      "https://www.hymaia.com/en/author/clement-baccar/"
+    ]
+  }
+}
+</script>

@@ -1,0 +1,14 @@
+{%- comment -%} Short write-up shown under the video carousel on the home page. {%- endcomment -%}
+{%- assign t = site.data.talks | where: "slug", include.slug | first -%}
+<article class="video-article" data-for="{{ t.index }}" hidden>
+  <p class="va-kicker">{{ t.kicker }}</p>
+  <div class="va-lang" lang="en">
+    <h3><a href="{{ '/talks/' | append: t.slug | append: '/' | relative_url }}">{{ t.title_en }}</a></h3>
+    {% capture body %}talks/{{ t.slug }}/en.html{% endcapture %}{% include {{ body }} %}
+  </div>
+  <div class="va-lang" lang="fr" hidden>
+    <h3><a href="{{ '/fr/talks/' | append: t.slug | append: '/' | relative_url }}">{{ t.title_fr }}</a></h3>
+    {% capture body %}talks/{{ t.slug }}/fr.html{% endcapture %}{% include {{ body }} %}
+  </div>
+  <p class="va-actions"><button type="button" class="va-more" aria-expanded="false">Read more</button><a class="va-watch" href="https://www.youtube.com/watch?v={{ t.video }}" target="_blank" rel="noopener">Watch on YouTube ↗</a></p>
+</article>

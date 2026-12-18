@@ -1,0 +1,27 @@
+<p class="va-intro">Avec Adrien, head of data de Brut, Clément montre comment une petite équipe data a construit une chaîne de doublage et de sous-titrage par IA à partir de briques existantes, sans être experte en LLM, et ce qui a coincé en route.</p>
+<div class="va-body">
+<h4>La chaîne, étape par étape</h4>
+<figure class="va-fig"><img src="/assets/img/talks/ai-dubbing-workflow.jpg" alt="La chaîne finale de doublage IA, de l'audio d'origine au voice-over" loading="lazy" width="1280" height="720"><figcaption>La chaîne finale de doublage IA, de l'audio d'origine au voice-over</figcaption></figure>
+<ul>
+<li><strong>Transcription et diarisation</strong> : OpenAI Whisper hallucinait sur les tournages en conditions réelles (manifestations, cuisines, personnes qui se coupent la parole), donc l'équipe est passée à Gladia.</li>
+<li><strong>Genre des voix et séparation des pistes</strong> : le segmenteur open source de l'INA et Spleeter de Deezer, pour attribuer une voix de synthèse adaptée à chaque intervenant et garder un mixage propre.</li>
+<li><strong>Traduction</strong> : GPT-4 est bon entre langues européennes. Pour des langues éloignées, passer par l'anglais comme langue pivot donne de meilleurs résultats.</li>
+<li><strong>Reformulation pour tenir le temps</strong> : l'anglais est environ 10 % plus court que le français et l'espagnol environ 10 % plus long, donc un LLM raccourcit ou allonge les phrases pour respecter la durée d'origine.</li>
+<li><strong>Synthèse vocale, sous-titres et habillage</strong> : les sous-titres sont découpés avec des règles grammaticales, et les textes à l'écran sont remplacés via les API de Premiere Pro.</li>
+</ul>
+<h4>Un humain valide toujours</h4>
+<p>Une erreur en début de chaîne se propage à toutes les étapes suivantes, donc les journalistes vérifient et ajustent chaque traduction dans l'éditeur de Checksub. Brut a choisi de ne pas faire, pour l'instant, de clonage de voix avec lip-sync sur ses journalistes, pour des raisons techniques et éthiques.</p>
+<h4>Les résultats</h4>
+<figure class="va-fig"><img src="/assets/img/talks/ai-dubbing-results.jpg" alt="Les résultats, et les limites que Brut s'est fixées" loading="lazy" width="1280" height="720"><figcaption>Les résultats, et les limites que Brut s'est fixées</figcaption></figure>
+<p>Une cinquantaine de vidéos courtes ont été publiées sur Brut America et Brut Spain. Le temps de traduction a été divisé par deux, les vidéos ont aussi bien performé que d'habitude, et moins de 1 % des commentaires se sont plaints de la voix IA. Deux règles fermes : pas de voix IA sur les breaking news, et chaque traduction est pilotée par un humain. Le prochain défi, c'est le passage à l'échelle, surtout côté Premiere Pro.</p>
+<figure class="va-fig"><img src="/assets/img/talks/ai-dubbing-takeaways.jpg" alt="La slide « key takeaways » du talk" loading="lazy" width="1280" height="720"><figcaption>La slide « key takeaways » du talk</figcaption></figure>
+<div class="va-takeaways">
+<p class="va-takeaways-title">À retenir</p>
+<ul>
+<li>Assembler des outils spécialisés plutôt que tout développer en interne.</li>
+<li>Le rôle du data scientist passe de l'entraînement des modèles à leur choix et leur assemblage.</li>
+<li>Garder une interface d'édition pour ceux qui ont le dernier mot.</li>
+</ul>
+</div>
+{% include talks/faq.html slug="gen-ai-days-ai-video-translation" lang="fr" %}
+</div>

@@ -1,0 +1,10 @@
+---
+layout: null
+permalink: /robots.txt
+sitemap: false
+---
+# Search engines and AI assistants are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: {{ site.url }}/sitemap.xml

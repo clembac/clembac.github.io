@@ -1,0 +1,222 @@
+[
+  {
+    "index": 1,
+    "slug": "ai-corner-podcast-ai-in-the-newsroom",
+    "video": "L8_SFgwgX14",
+    "date": "2025-05-07",
+    "date_en": "7 May 2025",
+    "date_fr": "7 mai 2025",
+    "minutes": 39,
+    "duration": "PT38M40S",
+    "kicker": "AI Corner · AI Partners podcast",
+    "title_en": "Where AI belongs in a newsroom, and where it doesn't",
+    "description_en": "In this AI Partners podcast episode, Clément goes behind the scenes of Generative AI at Brut. He covers what shipped, what was dropped, and why a media brand has to be careful about where AI goes so the newsroom keeps its own voice.",
+    "faq_en": [
+      {
+        "q": "How does Brut use Generative AI in its newsroom?",
+        "a": "For supervised video translation, YouTube thumbnails, turning videos into SEO articles and helping journalists prepare interviews. A Gen AI steering committee sets priorities every quarter."
+      },
+      {
+        "q": "Is video translation at Brut fully automated?",
+        "a": "No. A person always reviews the transcription, translation and subtitles, because fully automatic translation still makes visible mistakes."
+      },
+      {
+        "q": "How does a media brand keep its tone of voice when using AI?",
+        "a": "By choosing carefully where AI goes, and by building an editorial AI trained on the brand's own scripts, titles and transcripts."
+      }
+    ],
+    "image": null,
+    "title_fr": "Où mettre de l'IA dans une rédaction, et où ne pas en mettre",
+    "description_fr": "Dans cet épisode du podcast AI Corner (AI Partners), Clément raconte de l'intérieur l'IA générative chez Brut : ce qui est en prod, ce qui a été abandonné, et pourquoi un média doit choisir avec soin où mettre de l'IA pour ne pas perdre sa patte.",
+    "faq_fr": [
+      {
+        "q": "Comment Brut utilise-t-il l'IA générative dans sa rédaction ?",
+        "a": "Pour la traduction supervisée des vidéos, les vignettes YouTube, la transformation de vidéos en articles SEO et la préparation d'interviews. Un COPIL IA fixe les priorités chaque trimestre."
+      },
+      {
+        "q": "La traduction des vidéos est-elle 100 % automatique chez Brut ?",
+        "a": "Non. Un humain relit toujours la transcription, la traduction et les sous-titres, car la traduction entièrement automatique fait encore des erreurs visibles."
+      },
+      {
+        "q": "Comment un média garde-t-il son ton en utilisant l'IA ?",
+        "a": "En choisissant avec soin où mettre de l'IA, et en construisant une IA éditoriale entraînée sur ses propres scripts, titres et transcripts."
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "slug": "carnets-de-l-ia-generative-ai-at-brut",
+    "video": "Pxm_Fupr1kw",
+    "date": "2024-09-23",
+    "date_en": "23 September 2024",
+    "date_fr": "23 septembre 2024",
+    "minutes": 21,
+    "duration": "PT21M24S",
+    "kicker": "Les Carnets de l'IA · La Cité de l'IA",
+    "title_en": "Generative AI at Brut: an opportunity, not a threat",
+    "description_en": "On the Carnets de l'IA podcast, Clément explains how a social-first video outlet of about 200 people, with teams in Paris and India, uses Generative AI to make better content faster and to take it global.",
+    "faq_en": [
+      {
+        "q": "Why does Brut see Generative AI as an opportunity?",
+        "a": "It helps a young, global newsroom create better content faster and adapt it for other markets, rather than replacing jobs."
+      },
+      {
+        "q": "How does Brut turn videos into articles?",
+        "a": "A simple cloud app turns video transcripts into SEO-optimised articles that journalists proofread. About 150 articles were published this way."
+      },
+      {
+        "q": "What skills does an AI team in a media company need?",
+        "a": "Product people who link the newsroom and engineering, ML engineers who own models end to end, and strong prompt-engineering skills."
+      }
+    ],
+    "image": null,
+    "title_fr": "L'IA générative chez Brut : une opportunité, pas une menace",
+    "description_fr": "Dans le podcast Les Carnets de l'IA, Clément explique comment un média vidéo né sur les réseaux sociaux, d'environ 200 personnes entre Paris et l'Inde, utilise l'IA générative pour créer de meilleurs contenus, plus vite, et les rendre globaux.",
+    "faq_fr": [
+      {
+        "q": "Pourquoi Brut voit-il l'IA générative comme une opportunité ?",
+        "a": "Elle aide une rédaction jeune et internationale à créer de meilleurs contenus plus vite et à les adapter à d'autres marchés, plutôt qu'à remplacer des métiers."
+      },
+      {
+        "q": "Comment Brut transforme-t-il ses vidéos en articles ?",
+        "a": "Une app cloud simple transforme les transcripts en articles optimisés SEO, que les journalistes relisent. Environ 150 articles ont été publiés ainsi."
+      },
+      {
+        "q": "Quelles compétences faut-il dans une équipe IA d'un média ?",
+        "a": "Des profils produit qui font le lien entre rédaction et technique, des ML engineers qui gèrent les modèles de bout en bout, et une vraie compétence en prompt engineering."
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "slug": "gain-meetup-generative-ai-at-brut",
+    "video": "SbOfefBMiuI",
+    "date": "2024-06-26",
+    "date_en": "26 June 2024",
+    "date_fr": "26 juin 2024",
+    "minutes": 90,
+    "duration": "PT90M25S",
+    "kicker": "GAIN meetup #3 · GenAI Network · Incubateur HEC Paris",
+    "title_en": "Generative AI at Brut: assist, don't replace",
+    "description_en": "At the third GenAI Network meetup, Clément looks back at two years of building Brut's data platform and Generative AI tools for journalists and video editors, and at what really slows adoption down.",
+    "faq_en": [
+      {
+        "q": "What slowed Generative AI adoption at Brut?",
+        "a": "Three things: people did not know what the tools could and could not do, they had no easy access to licences and pro accounts, and there was no clear ethical and legal frame. Brut answered with training workshops, tool access and a usage guide."
+      },
+      {
+        "q": "How does Brut use AI to write articles from its videos?",
+        "a": "A pipeline takes the video transcript and the journalist's notes, then summarises, rewrites, optimises for SEO and fact-checks the numbers against the transcript. A journalist always reviews the article before it is published."
+      },
+      {
+        "q": "Why is Brut fine-tuning a Mistral model?",
+        "a": "To get a newsroom model that writes in Brut's own style, for articles, titles and descriptions, and replies to comments. Journalists also found Mistral better at writing in French."
+      }
+    ],
+    "image": null,
+    "title_fr": "L'IA générative chez Brut : assister, pas remplacer",
+    "description_fr": "Au troisième meetup du GenAI Network, Clément revient sur deux ans de construction de la plateforme data de Brut et d'outils d'IA générative pour les journalistes et les monteurs, et sur ce qui freine vraiment leur adoption.",
+    "faq_fr": [
+      {
+        "q": "Qu'est-ce qui freinait l'adoption de l'IA générative chez Brut ?",
+        "a": "Trois choses : le manque de connaissance des possibilités et des limites des outils, l'accès aux licences et aux comptes pro, et l'absence de cadre éthique et juridique clair. Brut y a répondu par des ateliers d'acculturation, l'accès aux outils et un guide d'utilisation."
+      },
+      {
+        "q": "Comment Brut utilise-t-il l'IA pour rédiger des articles à partir de ses vidéos ?",
+        "a": "Un pipeline part du transcript de la vidéo et des notes du journaliste, puis résume, reformule, optimise pour le SEO et vérifie les chiffres par rapport au transcript. Un journaliste relit toujours l'article avant publication."
+      },
+      {
+        "q": "Pourquoi Brut spécialise-t-il un modèle Mistral ?",
+        "a": "Pour disposer d'une IA rédactionnelle qui écrit avec la grammaire de Brut : articles, titres et descriptions, réponses aux commentaires. Les journalistes trouvent aussi Mistral meilleur pour écrire en français."
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "slug": "gen-ai-days-ai-video-translation",
+    "video": "e65GwpqRpOg",
+    "date": "2024-01-26",
+    "date_en": "26 January 2024",
+    "date_fr": "26 janvier 2024",
+    "minutes": 36,
+    "duration": "PT35M40S",
+    "kicker": "Gen AI Days Paris · Generative AI France",
+    "title_en": "Translating news videos with Generative AI: lessons from Brut",
+    "description_en": "Together with Adrien, Brut's head of data, Clément shows how a small data team built an AI dubbing and subtitling pipeline from off-the-shelf parts, without being LLM experts, and what broke along the way.",
+    "faq_en": [
+      {
+        "q": "How do you translate a video with Generative AI?",
+        "a": "Transcribe and diarize the audio, detect speaker gender and separate voices, translate (through English for distant languages), reword to fit the timing, then regenerate the voice, subtitles and on-screen text."
+      },
+      {
+        "q": "Why did Brut move from Whisper to Gladia?",
+        "a": "Whisper hallucinated on noisy field footage with overlapping speakers. Gladia gave better quality, diarization and scalability at the right cost."
+      },
+      {
+        "q": "Does AI dubbing hurt video performance?",
+        "a": "Not at Brut: about fifty translated shorts performed like other videos, and fewer than 1% of comments objected to the AI voice."
+      }
+    ],
+    "image": "/assets/img/talks/ai-dubbing-workflow.jpg",
+    "title_fr": "Traduire des vidéos d'info avec l'IA générative : les leçons de Brut",
+    "description_fr": "Avec Adrien, head of data de Brut, Clément montre comment une petite équipe data a construit une chaîne de doublage et de sous-titrage par IA à partir de briques existantes, sans être experte en LLM, et ce qui a coincé en route.",
+    "faq_fr": [
+      {
+        "q": "Comment traduire une vidéo avec l'IA générative ?",
+        "a": "Transcrire et diariser l'audio, détecter le genre des voix et séparer les pistes, traduire (via l'anglais pour les langues éloignées), reformuler pour tenir le temps, puis régénérer la voix, les sous-titres et les textes à l'écran."
+      },
+      {
+        "q": "Pourquoi Brut est-il passé de Whisper à Gladia ?",
+        "a": "Whisper hallucinait sur les tournages bruyants avec plusieurs intervenants. Gladia offrait une meilleure qualité, la diarisation et le passage à l'échelle pour un coût adapté."
+      },
+      {
+        "q": "Le doublage IA dégrade-t-il la performance des vidéos ?",
+        "a": "Pas chez Brut : une cinquantaine de shorts traduits ont performé comme les autres vidéos, et moins de 1 % des commentaires se sont plaints de la voix IA."
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "slug": "hymaia-ethical-ai-by-design",
+    "video": "111FOvc3JDs",
+    "date": "2023-07-11",
+    "date_en": "11 July 2023",
+    "date_fr": "11 juillet 2023",
+    "minutes": 27,
+    "duration": "PT26M40S",
+    "kicker": "hymaïa · keynote",
+    "title_en": "Ethical AI by design: when audience trust is the business",
+    "description_en": "When around 90% of your audience trusts your content, AI ethics becomes a business requirement. In this hymaïa keynote, Brut's data team explains how they handle it in practice, using Brut's own recommendation algorithm as the example.",
+    "faq_en": [
+      {
+        "q": "What does “ethical AI by design” mean for a media company?",
+        "a": "Starting from the impact on people: limiting bias, explaining how systems work and being careful with Generative AI, because audience trust is the business."
+      },
+      {
+        "q": "How does Brut limit bias in its recommendation algorithm?",
+        "a": "By monitoring KPIs and the content mix, leaving out demographic variables and letting editors boost lives and breaking news. Serendipity and bias detection with simulated users are next."
+      },
+      {
+        "q": "Which good practices does Brut follow with Generative AI?",
+        "a": "Prefer open-source or self-hosted models, train the whole data team, and label AI-generated visuals."
+      }
+    ],
+    "image": "/assets/img/talks/ethical-ai-audience-trust.jpg",
+    "title_fr": "Une IA éthique by design : quand la confiance de l'audience est le business",
+    "description_fr": "Quand environ 90 % de votre audience fait confiance à vos contenus, l'éthique de l'IA devient une exigence business. Dans cette keynote hymaïa, l'équipe data de Brut explique comment elle s'y prend concrètement, en prenant l'exemple de son propre algorithme de recommandation.",
+    "faq_fr": [
+      {
+        "q": "Que veut dire « IA éthique by design » pour un média ?",
+        "a": "Partir de l'impact sur les individus : limiter les biais, expliquer le fonctionnement des systèmes et encadrer l'IA générative, car la confiance de l'audience est le business."
+      },
+      {
+        "q": "Comment Brut limite-t-il les biais de son algorithme de recommandation ?",
+        "a": "En suivant des KPI et l'équilibre des contenus, en excluant les variables démographiques et en laissant la rédaction surpondérer lives et breaking news. Prochaines étapes : sérendipité et détection des biais avec des utilisateurs de synthèse."
+      },
+      {
+        "q": "Quelles bonnes pratiques Brut suit-il avec l'IA générative ?",
+        "a": "Privilégier les modèles open source ou hébergés en interne, sensibiliser toute l'équipe data et signaler les visuels générés par IA."
+      }
+    ]
+  }
+]

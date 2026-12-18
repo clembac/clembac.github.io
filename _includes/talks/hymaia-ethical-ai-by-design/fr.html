@@ -1,0 +1,27 @@
+<p class="va-intro">Quand environ 90 % de votre audience fait confiance à vos contenus, l'éthique de l'IA devient une exigence business. Dans cette keynote hymaïa, l'équipe data de Brut explique comment elle s'y prend concrètement, en prenant l'exemple de son propre algorithme de recommandation.</p>
+<div class="va-body">
+<h4>Partir de l'impact sur les individus</h4>
+<figure class="va-fig"><img src="/assets/img/talks/ethical-ai-audience-trust.jpg" alt="La confiance de l'audience de Brut comparée aux autres médias (slide de la keynote)" loading="lazy" width="1280" height="720"><figcaption>La confiance de l'audience de Brut comparée aux autres médias (slide de la keynote)</figcaption></figure>
+<p>Il n'existe pas de définition consensuelle de « l'IA éthique », mais les exemples d'échecs ne manquent pas : algorithmes de recrutement biaisés, coût environnemental, systèmes opaques qui décident de l'avenir des gens. Leur point commun, c'est l'impact sur les individus. L'équipe part de là, et considère chaque professionnel de la data à la fois comme utilisateur, concepteur et garant de la régulation.</p>
+<h4>Un feed de recommandation avec garde-fous</h4>
+<figure class="va-fig"><img src="/assets/img/talks/ethical-ai-recommendation-feed.jpg" alt="Comment le feed de l'app Brut combine similarité de contenu et filtrage collaboratif" loading="lazy" width="1280" height="720"><figcaption>Comment le feed de l'app Brut combine similarité de contenu et filtrage collaboratif</figcaption></figure>
+<p>Clément présente l'algorithme du feed de l'app Brut, en production depuis avril 2023 et réentraîné chaque jour. Il combine similarité de contenu et filtrage collaboratif, avec des signaux explicites (likes, partages) et implicites (temps de visionnage). Pour limiter le biais de popularité et les bulles de filtre, l'équipe :</p>
+<ul>
+<li>suit des KPI business et l'équilibre des types de contenus dans le feed ;</li>
+<li>a exclu les variables démographiques dès le départ ;</li>
+<li>laisse la rédaction surpondérer les lives et les breaking news.</li>
+</ul>
+<p>Prochaines étapes : plus de sérendipité, et une détection des biais avec des utilisateurs de synthèse, construite avec des chercheurs.</p>
+<figure class="va-fig"><img src="/assets/img/talks/ethical-ai-bias-mitigation.jpg" alt="Stratégie de mitigation des biais : ce qui est en production et ce qui arrive" loading="lazy" width="1280" height="720"><figcaption>Stratégie de mitigation des biais : ce qui est en production et ce qui arrive</figcaption></figure>
+<h4>Des règles pour l'IA générative</h4>
+<p>Pour un média, les hallucinations, l'absence de sources et la désinformation sont des risques majeurs. L'équipe privilégie donc les modèles open source ou hébergés en interne plutôt que les boîtes noires, sensibilise toute l'équipe data (pas seulement les data scientists), et travaille à signaler clairement les visuels générés par IA.</p>
+<div class="va-takeaways">
+<p class="va-takeaways-title">À retenir</p>
+<ul>
+<li>Les biais viennent de la façon dont on construit l'IA et des données qu'on lui donne : recruter divers est un levier technique.</li>
+<li>L'explicabilité, c'est de la bonne conduite du changement : co-conception, recette avec les utilisateurs, formation.</li>
+<li>Partir de zéro, sans legacy, est le meilleur moment pour intégrer l'éthique.</li>
+</ul>
+</div>
+{% include talks/faq.html slug="hymaia-ethical-ai-by-design" lang="fr" %}
+</div>

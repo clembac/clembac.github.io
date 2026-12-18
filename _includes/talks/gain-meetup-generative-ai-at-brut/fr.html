@@ -1,0 +1,22 @@
+<p class="va-intro">Au troisième meetup du GenAI Network, Clément revient sur deux ans de construction de la plateforme data de Brut et d'outils d'IA générative pour les journalistes et les monteurs, et sur ce qui freine vraiment leur adoption.</p>
+<div class="va-body">
+<h4>Après la hype, ce qui sert vraiment</h4>
+<p>Brut a beaucoup testé : vidéos entièrement automatisées, avatars, clonage de voix. La qualité n'a jamais été suffisante pour une audience qui fait confiance au média. Ce qui a marché était plus modeste : la traduction de vidéos, l'analyse des commentaires, et les graphistes qui utilisent l'IA pour les vignettes et les illustrations. D'où la règle de tous les projets depuis : l'IA assiste les journalistes, les monteurs et la post-prod, elle ne les remplace jamais.</p>
+<h4>Trois freins, trois réponses</h4>
+<p>Une phase de discovery a fait ressortir trois obstacles. Les équipes ne savaient pas ce que les outils permettaient : place aux ateliers d'acculturation. Elles n'y avaient pas accès : Brut a réglé licences et comptes pro. Et personne ne connaissait les règles (ai-je le droit de publier ça ? faut-il un disclaimer ?) : un guide d'utilisation est en cours.</p>
+<h4>Un bot Slack qui cite ses sources</h4>
+<p>Premier quick win : un bot Slack connecté à GPT pour reformuler, traduire et brainstormer. Une fonction de recherche construite avec GPT Researcher et Tavily résume une question avec les liens vers ses sources, parce que les journalistes doivent pouvoir tout vérifier. Une cinquantaine de personnes l'utilisent chaque jour.</p>
+<h4>De la vidéo à l'article</h4>
+<p>Brut est un média vidéo, mais son site a besoin de texte. Un pipeline part du transcript et des notes du journaliste, puis résume, reformule, optimise pour le SEO et vérifie les chiffres par rapport au transcript. Les journalistes rédigent deux fois plus d'articles, avec des performances SEO similaires, pour moins d'un euro par article en coûts de LLM. Un humain relit toujours avant publication, et chaque génération est suivie pour s'assurer que la qualité tient.</p>
+<h4>Une IA rédactionnelle</h4>
+<p>Prochaine étape : un modèle qui écrit comme Brut. Lors d'un hackathon Mistral, l'équipe a commencé à spécialiser un modèle Mistral sur les archives de Brut pour rédiger des articles, suggérer titres et descriptions, et proposer des réponses aux dizaines de milliers de commentaires reçus chaque mois.</p>
+<div class="va-takeaways">
+<p class="va-takeaways-title">À retenir</p>
+<ul>
+<li>L'IA générative sert à assister les équipes, pas à les remplacer.</li>
+<li>Les vrais défis sont humains : conduite du changement, ROI concret et collaboration étroite avec la rédaction.</li>
+<li>Monitorer chaque génération, et soigner ses données dès maintenant : la connaissance bien documentée nourrira les futurs projets d'IA.</li>
+</ul>
+</div>
+{% include talks/faq.html slug="gain-meetup-generative-ai-at-brut" lang="fr" %}
+</div>

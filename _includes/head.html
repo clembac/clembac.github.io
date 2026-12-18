@@ -1,0 +1,23 @@
+<meta charset="UTF-8">
+<script>document.documentElement.className += " js";</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+
+{% seo title=false %}
+{%- if page.talk %}
+<link rel="alternate" hreflang="en" href="{{ site.url }}/talks/{{ page.talk }}/">
+<link rel="alternate" hreflang="fr" href="{{ site.url }}/fr/talks/{{ page.talk }}/">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}/talks/{{ page.talk }}/">
+{%- endif %}
+<title>{{ page.title | default: site.title }}</title>
+
+<!-- Structured data: who this site is about -->
+{% unless page.talk %}{% include schema-person.html %}{% endunless %}
+
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
